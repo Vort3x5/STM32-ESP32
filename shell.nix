@@ -5,7 +5,9 @@ pkgs.mkShell {
     arduino-ide
     platformio
     stm32cubemx
-    
+	gcc-arm-embedded
+	stlink
+
     (python3.withPackages (ps: with ps; [
       pip
       setuptools
